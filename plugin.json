@@ -1,0 +1,17 @@
+{
+  "name": "tax-cit-loss-carryforward-032",
+  "displayName": "Kết chuyển lỗ 5 năm liên tục và lập Phụ lục 03-2/TNDN",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/tax-cit-loss-carryforward-032",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Kết chuyển lỗ 5 năm liên tục và lập Phụ lục 03-2/TNDN - Theo dõi chính xác số lỗ tính thuế phát sinh qua các năm | AI Skill Thuế 2026",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill tax-cit-loss-carryforward-032 cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho tax-cit-loss-carryforward-032"
+  ]
+}
